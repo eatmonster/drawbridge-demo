@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-21T19:11:18Z",
+  "data": {
+    "running": [
+      {
+        "name": "/morning",
+        "detail": "mail 3/3 → cal ✓ → synthesizing",
+        "source": "tile-fired",
+        "started_at": "2026-07-21T19:09:18Z"
+      }
+    ],
+    "tonight": [
+      {
+        "time": "03:30",
+        "name": "acme velocity — riverton metro",
+        "detail": "daily pull · the freshness experiment",
+        "last_status": null
+      },
+      {
+        "time": "04:10",
+        "name": "widget-engine daily",
+        "detail": "ingest → score → artifact",
+        "last_status": "ok"
+      }
+    ],
+    "staged": [],
+    "last_completed": [
+      {
+        "time": "05:47",
+        "name": "/morning",
+        "status": "ok",
+        "detail": "brief written",
+        "cost_usd": 0.54,
+        "duration": "2m14s"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# DEMO watch list — fictional
+watches:
+- id: sms-bridge
+  label: SMS bridge — ingestion
+  severity: critical
+  probe:
+    type: file_freshness
+    path: _shared/morning-review/state/sms-last-ingest.txt
+    max_age_seconds: 1800
+  cadence_seconds: 120
+  restart_hint: Re-pair the SMS bridge on the phone (scan the QR), then re-run /morning.

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-21T19:11:18Z",
+  "data": {
+    "products": [
+      {
+        "name": "Widget Engine",
+        "gate": "operating",
+        "operator_queue": [
+          "Ratify the widget taxonomy",
+          "Approve the v2 spend"
+        ],
+        "next": "v2 scoping after the taxonomy ratification",
+        "days_since_activity": 1,
+        "workspace": "acme/_founder-layer/02-internal-products/widget-engine",
+        "repo": "acme/widget-engine",
+        "notes": "fixture product"
+      },
+      {
+        "name": "Gadget Console",
+        "gate": "building",
+        "operator_queue": [],
+        "next": "Stage 3 wiring, then the design reconcile",
+        "days_since_activity": 0,
+        "workspace": "acme/_founder-layer/02-internal-products/gadget-console"
+      },
+      {
+        "name": "Sprocket Digest",
+        "gate": "parked",
+        "operator_queue": [
+          "Re-prioritize after the Q3 launch"
+        ],
+        "next": "Modernization pass when unparked",
+        "days_since_activity": 34,
+        "workspace": "acme/_founder-layer/02-internal-products/sprocket-digest",
+        "notes": "working code, deliberately parked"
+      }
+    ]
+  }
+}

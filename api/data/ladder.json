@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-21T19:11:18Z",
+  "data": {
+    "entities": [
+      {
+        "name": "Acme Pottery Co",
+        "tier": "own-company",
+        "stage": "consulting",
+        "last_touch": "2026-06-30",
+        "next_action": "Price the phase-1 design",
+        "notes": "fixture entity",
+        "days_since_touch": 21
+      },
+      {
+        "name": "Bluebird Realty",
+        "tier": "prospect",
+        "stage": "sales",
+        "last_touch": null,
+        "next_action": "",
+        "days_since_touch": null
+      },
+      {
+        "name": "Cedar & Vine",
+        "tier": "friends-family",
+        "stage": "discovery",
+        "last_touch": "2026-07-13",
+        "next_action": "Send the SOW",
+        "days_since_touch": 21
+      }
+    ]
+  }
+}

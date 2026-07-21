@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "actions": [
+    {
+      "id": "act-deck-test",
+      "title": "Run the deck test",
+      "why": "the live round-trip target",
+      "skill": "deck-test",
+      "args": {
+        "message": "hello from the demo"
+      },
+      "status": "pending",
+      "source": "producer:demo",
+      "created_at": "2026-07-21T17:11:18Z"
+    },
+    {
+      "id": "act-outward-demo",
+      "title": "Send the fictional outward thing",
+      "why": "shows the click-gate on outward blast radius",
+      "skill": "fixture-outward",
+      "args": {},
+      "status": "pending",
+      "source": "producer:demo",
+      "created_at": "2026-07-21T18:11:18Z"
+    }
+  ]
+}

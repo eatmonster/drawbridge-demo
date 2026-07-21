@@ -1,0 +1,31 @@
+# FIXTURE Skill Allowlist — fictional; the canonical lives in the Data Plane
+skills:
+  deck-test:
+    description: Fixture skill — echoes its args (the v1 live round-trip target)
+    args_schema:
+      type: object
+      additionalProperties: false
+      properties:
+        message:
+          type: string
+    side_effects: data-plane
+    allowed_tools:
+    - Read
+    max_turns: 3
+    timeout_s: 120
+    tile:
+      label: Deck Test
+    smoke: passed
+  fixture-outward:
+    description: Fixture skill with an outward blast radius (always click-gated)
+    args_schema: {}
+    side_effects: outward
+    allowed_tools:
+    - Read
+    - Bash
+    permission_mode: dontAsk
+    max_turns: 10
+    timeout_s: 300
+    tile:
+      label: Outward Fixture
+    smoke: pending

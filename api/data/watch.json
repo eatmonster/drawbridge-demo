@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-21T19:11:18Z",
+  "data": {
+    "watches": [
+      {
+        "id": "sms-bridge",
+        "label": "SMS bridge — ingestion",
+        "state": "down",
+        "severity": "critical",
+        "down_since": "2026-07-19T19:11:18Z",
+        "restart_hint": "Re-pair the SMS bridge on the phone (scan the QR), then re-run /morning.",
+        "last_checked": "2026-07-21T19:11:18Z",
+        "detail": "API answers but nothing lands"
+      }
+    ],
+    "prober_ok": true,
+    "prober_last_run": "2026-07-21T19:11:18Z"
+  }
+}

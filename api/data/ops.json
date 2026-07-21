@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-21T19:11:18Z",
+  "data": {
+    "services": [
+      {
+        "name": "dp-widget-engine.service",
+        "state": "active"
+      },
+      {
+        "name": "dp-drawbridge-runner.service",
+        "state": "active"
+      }
+    ],
+    "crons": [
+      {
+        "name": "widget-daily",
+        "last_run": "2026-07-21T18:31:18Z",
+        "exit": 0
+      },
+      {
+        "name": "db-collect-ops",
+        "last_run": "2026-07-21T18:56:18Z",
+        "exit": 0
+      }
+    ],
+    "disk": {
+      "free_gb": 512.4
+    },
+    "builds": [
+      {
+        "repo": "gadget-console",
+        "last_commit_at": "2026-07-20T19:11:18Z",
+        "subject": "stage-3 wiring landed"
+      }
+    ],
+    "ii_runs": [
+      {
+        "at": "2026-07-19T19:11:18Z",
+        "label": "acme-interview-run"
+      }
+    ],
+    "claude_usage": {
+      "available": false,
+      "drawbridge_run_cost_usd": 0.87,
+      "window": "7d",
+      "note": "account-wide usage not cheaply available; run-cost sum is real (amendment A)"
+    }
+  }
+}
